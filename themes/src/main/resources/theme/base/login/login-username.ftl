@@ -7,7 +7,7 @@
 <!-- template: login-username.ftl -->
 
     <#if section = "header">
-        ${msg("loginAccountTitle")}
+        ${msg("loginAccountTitle")} - A
     <#elseif section = "form">
         <div id="kc-form">
             <div id="kc-form-wrapper">
